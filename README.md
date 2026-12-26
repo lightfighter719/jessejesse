@@ -1,11 +1,11 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).<br />
 
 
-<img width="1224" height="1001" alt="Screenshot 2026-12-26 at 01 40 00" src="https://github.com/user-attachments/assets/dc6e1f33-fced-42e8-82b7-b3a540e36ad8" />
+<img width="1224" height="1001" alt="Screenshot 2026-12-26 at 01 40 00" src="https://github.com/user-attachments/assets/dc6e1f33-fced-42e8-82b7-b3a540e36ad8" /><br />
 
 
-
-First, run the development server:
+&nbsp;
+running the dev server
 
 ```bash
 npm run dev
