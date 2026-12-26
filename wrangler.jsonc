@@ -1,0 +1,48 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "jessejesse",
+  "account_id": "9bcbdd98a5e8c11203c93aadb1d04ace",
+  "compatibility_date": "2026-12-26",
+  "compatibility_flags": ["nodejs_compat"],
+  "main": "vinext/server/fetch-handler",
+  "upload_source_maps": true,
+  "observability": {
+    "enabled": true,
+    "logs": {
+      "enabled": true
+    },
+    "traces": {
+      "enabled": true,
+      "head_sampling_rate": 0.05
+    }
+  },
+  "workers_dev": true,
+  "routes": [
+    { "pattern": "jessejesse.com", "custom_domain": true }
+    // Once the existing DNS record on `www.jessejesse.com` is removed in Cloudflare DNS, uncomment below:
+    // { "pattern": "www.jessejesse.com", "custom_domain": true }
+  ],
+  "kv_namespaces": [
+    {
+      "binding": "KV",
+      "id": "d1ac85acf4784a4984091ea63a7c4326"
+    }
+  ],
+  "services": [
+    {
+      "binding": "GIT_API",
+      "service": "git"
+    }
+  ],
+  "assets": {
+    "directory": "dist/client",
+    "html_handling": "none",
+    "not_found_handling": "none",
+    "binding": "ASSETS",
+    "run_worker_first": [
+      "/*",
+      "!/_next/static/*",
+      "!/*/_next/static/*"
+    ]
+  }
+}
