@@ -77,7 +77,7 @@ export const PROFILE = {
       name: "X",
       handle: "@Lightfighter719",
       url: "https://x.com/Lightfighter719",
-      description: "Updates on builds, web experiments, tech notes, and day-to-day dispatches.",
+      description: "Updates on builds, web experiments, tech notes, and day-to-day OPS.",
     },
     linkedin: {
       name: "LinkedIn",
