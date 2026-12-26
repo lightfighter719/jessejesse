@@ -44,8 +44,18 @@ export function VisitorSignal({ onNotify }: VisitorSignalProps) {
   useEffect(() => {
     let cancelled = false;
     fetch("/api/guestbook", { cache: "no-store" })
-      .then((res) => (res.ok ? res.json() : null))
-      .then((data: { likes?: number; notes?: GuestNote[] } | null) => {
+      .then(async (res): Promise<{ likes?: number; notes?: GuestNote[] } | null> => {
+        if (!res.ok) return null;
+
+        const data: unknown = await res.json();
+
+        if (!data || typeof data !== "object" || Array.isArray(data)) {
+          return null;
+        }
+
+        return data as { likes?: number; notes?: GuestNote[] };
+      })
+      .then((data) => {
         if (cancelled) return;
         try {
           if (window.localStorage.getItem("jr-liked") === "1") {
