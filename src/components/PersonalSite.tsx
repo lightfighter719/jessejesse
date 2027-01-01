@@ -16,6 +16,7 @@ import { CommandPalette } from "./CommandPalette";
 import { CredentialModal } from "./CredentialModal";
 import { BookModal } from "./BookModal";
 import { FieldNoteModal } from "./FieldNoteModal";
+import { ColoradoStatusPill } from "./ColoradoStatusPill";
 import { HeroTerminal } from "./HeroTerminal";
 import { VisitorSignal } from "./VisitorSignal";
 import { ProjectsSection } from "./ProjectsSection";
@@ -80,28 +81,7 @@ export function PersonalSite() {
           <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
             <div className="grid items-center gap-8 sm:gap-12 lg:grid-cols-12 lg:gap-10">
               <div className="min-w-0 lg:col-span-7">
-                <div
-                  className="inline-flex max-w-full flex-wrap items-center gap-x-2 gap-y-0.5 rounded-xl border px-3 py-1.5 font-mono text-[11px] leading-snug sm:rounded-full sm:py-1 sm:text-xs"
-                  style={{
-                    backgroundColor: "var(--status-soft)",
-                    borderColor: "color-mix(in srgb, var(--status) 35%, transparent)",
-                    color: "var(--status)",
-                  }}
-                >
-                  <span className="inline-flex items-center gap-2">
-                    <span
-                      className="h-2 w-2 shrink-0 rounded-full"
-                      style={{ backgroundColor: "var(--status)" }}
-                    />
-                    <span>{PROFILE.availability}</span>
-                  </span>
-                  <span className="hidden sm:inline" style={{ color: "var(--fg-subtle)" }}>
-                    ·
-                  </span>
-                  <span className="pl-4 sm:pl-0" style={{ color: "var(--fg-muted)" }}>
-                    {PROFILE.location}
-                  </span>
-                </div>
+                <ColoradoStatusPill />
 
                 <h1
                   className="mt-5 text-[2.35rem] leading-[1.08] font-bold tracking-tight sm:mt-6 sm:text-5xl lg:text-[3.5rem]"
