@@ -129,7 +129,7 @@ export function PersonalSite() {
                   <a
                     href={PROFILE.socials.x.url}
                     target="_blank"
-                    rel="noopener noreferrer"
+                    rel="me noopener noreferrer"
                     className="order-1 inline-flex flex-1 items-center justify-center gap-2.5 rounded-lg px-4 py-2.5 text-sm font-semibold transition-opacity hover:opacity-90 sm:flex-none"
                     style={{
                       backgroundColor: "var(--accent)",
@@ -144,7 +144,7 @@ export function PersonalSite() {
                   <a
                     href={PROFILE.socials.linkedin.url}
                     target="_blank"
-                    rel="noopener noreferrer"
+                    rel="me noopener noreferrer"
                     className="order-4 inline-flex w-full items-center justify-center gap-2.5 rounded-lg border px-4 py-2.5 text-sm font-semibold transition-colors sm:order-2 sm:w-auto"
                     style={{
                       backgroundColor: "var(--bg-card)",
@@ -163,7 +163,7 @@ export function PersonalSite() {
                   <a
                     href={PROFILE.socials.github.url}
                     target="_blank"
-                    rel="noopener noreferrer"
+                    rel="me noopener noreferrer"
                     aria-label="GitHub profile (@lightfighter719)"
                     title="GitHub (lightfighter719)"
                     className="order-2 inline-flex h-[42px] w-[42px] shrink-0 items-center justify-center rounded-lg border transition-colors sm:order-3 sm:h-10 sm:w-10"
@@ -179,7 +179,7 @@ export function PersonalSite() {
                   <a
                     href={PROFILE.socials.hub.url}
                     target="_blank"
-                    rel="noopener noreferrer"
+                    rel="me noopener noreferrer"
                     aria-label="Resume at me.jessejesse.com"
                     title="Resume (me.jessejesse.com)"
                     className="order-3 inline-flex h-[42px] w-[42px] shrink-0 items-center justify-center rounded-lg border transition-colors sm:order-4 sm:h-10 sm:w-10"

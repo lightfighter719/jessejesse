@@ -1,0 +1,30 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+/og-image.png
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+/apple-touch-icon.png
+  Cache-Control: public, max-age=604800
+
+/icon192.png
+  Cache-Control: public, max-age=604800
+
+/icon512.png
+  Cache-Control: public, max-age=604800
+
+/icon-round-32x32.png
+  Cache-Control: public, max-age=604800
+
+/icon-round-64x64.png
+  Cache-Control: public, max-age=604800
+
+/icon-round-196x196.png
+  Cache-Control: public, max-age=604800
+
+/llms.txt
+  Content-Type: text/plain; charset=utf-8
+  Cache-Control: public, max-age=3600

@@ -1,0 +1,24 @@
+# Jesse Roper — JesseJesse.com
+
+> Official personal website, engineering portfolio, and interactive edge micro-lab of Jesse Roper (@Lightfighter719), IT & Networking Engineer, U.S. military veteran, CompTIA Tech+ certified builder, and founder of JRS Developments in Colorado Springs, Colorado (719).
+
+## Core Identity & Official Links
+- Canonical Site: https://jessejesse.com/
+- X (Twitter): https://x.com/Lightfighter719 (@Lightfighter719)
+- LinkedIn: https://www.linkedin.com/in/jrsdevelopments/
+- GitHub: https://github.com/lightfighter719
+- Resume: https://me.jessejesse.com
+
+## Credentials & Background
+- CompTIA Tech+ (Credly Verified): https://www.credly.com/badges/c8de13c5-ae1d-42c3-8d2e-96cb8a0b2bc7/public_url
+- Education: Colorado Technical University (Information Technology & Networking)
+- Service: U.S. Armed Forces Military Veteran
+
+## Featured Projects & Interactive Tools
+- Interactive Micro-Lab (https://jessejesse.com/#lab): IPv4 CIDR subnet calculator, live Cloudflare Edge IP JSON probe, UTF-8 Base64 codec, and edge GitHub Search.
+- GitHub Search API Worker: https://git.jessejesse.workers.dev (integrated via Cloudflare Worker Service Binding)
+- Doodle Wall: https://doodle.jessejesse.com (anonymous browser drawing wall)
+- Visitor Signal: Cloudflare Workers KV-backed likes and guestbook dispatches.
+
+## Book
+- Veteran Benefits Secrets Unlocked (Digital eBook, $19.99 USD): https://buy.stripe.com/bJe3cvaJC57b0xGfmLfw40f

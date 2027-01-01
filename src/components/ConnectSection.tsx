@@ -173,7 +173,7 @@ export function ConnectSection({ onNotify }: ConnectSectionProps) {
                 <a
                   href={channel.url}
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="me noopener noreferrer"
                   className="inline-flex w-full shrink-0 items-center justify-center gap-1.5 rounded-md px-3.5 py-2.5 text-xs font-semibold transition-opacity hover:opacity-90 sm:w-auto sm:py-2"
                   style={{
                     backgroundColor: "var(--accent)",
@@ -195,7 +195,7 @@ export function ConnectSection({ onNotify }: ConnectSectionProps) {
               key={channel.id}
               href={channel.url}
               target="_blank"
-              rel="noopener noreferrer"
+              rel="me noopener noreferrer"
               className="card-interactive flex min-w-0 items-center justify-between gap-3 rounded-xl px-4 py-4 sm:gap-4 sm:px-5"
             >
               <div className="flex min-w-0 items-center gap-3.5">
