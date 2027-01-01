@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { PROFILE } from "@/data/profile";
 import { useTheme } from "./ThemeProvider";
-import { CloseIcon, MenuIcon, MoonIcon, SearchIcon, SunIcon } from "./Icons";
+import { CloseIcon, JesseLogo, MenuIcon, MoonIcon, SearchIcon, SunIcon } from "./Icons";
 
 interface NavbarProps {
   onOpenCommand: () => void;
@@ -35,14 +35,14 @@ export function Navbar({ onOpenCommand }: NavbarProps) {
           className="group flex items-center gap-2.5 text-sm font-semibold tracking-tight"
         >
           <span
-            className="flex h-8 w-8 items-center justify-center rounded-md border font-mono text-xs font-bold tracking-wider transition-colors"
+            className="flex h-8 w-8 items-center justify-center rounded-md border transition-colors"
             style={{
               backgroundColor: "var(--accent-soft)",
               borderColor: "color-mix(in srgb, var(--accent) 40%, transparent)",
               color: "var(--accent)",
             }}
           >
-            {PROFILE.monogram}
+            <JesseLogo className="h-5 w-5" />
           </span>
           <span className="flex flex-col leading-none">
             <span className="text-[15px] font-semibold" style={{ color: "var(--fg)" }}>

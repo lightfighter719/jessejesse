@@ -99,10 +99,19 @@ export function buildStructuredDataGraph() {
         "@id": `${SITE_URL}/#organization`,
         name: PROFILE.brand,
         url: `${SITE_URL}/`,
+        logo: {
+          "@type": "ImageObject",
+          "@id": `${SITE_URL}/#logo`,
+          url: `${SITE_URL}/icon512.png`,
+          contentUrl: `${SITE_URL}/bimi-logo.svg`,
+          width: 512,
+          height: 512,
+          caption: "JesseJesse.com Logo",
+        },
         founder: {
           "@id": `${SITE_URL}/#person`,
         },
-        sameAs: [PROFILE.socials.linkedin.url],
+        sameAs: [PROFILE.socials.linkedin.url, "https://bimi-svg.netlify.app"],
       },
       {
         "@type": "Book",

@@ -7,6 +7,10 @@
 /og-image.png
   Cache-Control: public, max-age=86400, stale-while-revalidate=604800
 
+/bimi-logo.svg
+  Content-Type: image/svg+xml
+  Cache-Control: public, max-age=604800
+
 /apple-touch-icon.png
   Cache-Control: public, max-age=604800
 

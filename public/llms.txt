@@ -8,6 +8,7 @@
 - LinkedIn: https://www.linkedin.com/in/jrsdevelopments/
 - GitHub: https://github.com/lightfighter719
 - Resume: https://me.jessejesse.com
+- BIMI Logo (SVG Tiny P/S): https://jessejesse.com/bimi-logo.svg (https://bimi-svg.netlify.app)
 
 ## Credentials & Background
 - CompTIA Tech+ (Credly Verified): https://www.credly.com/badges/c8de13c5-ae1d-42c3-8d2e-96cb8a0b2bc7/public_url
